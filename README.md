@@ -9,7 +9,7 @@ Site de provas da equipe Insanos Adventure, de Petrolina (PE): trail run e ultra
 | `vps/` | [Passo a passo da VPS](vps/GUIA.md), modelo de e-mail e configuração do servidor |
 | `ferramentas/` | A lista de provas e o programa que monta o site |
 
-Com `site/config.js` vazio, o site abre como demonstração e nada sai do navegador. Com o endereço e a chave pública do Supabase preenchidos, os cadastros vão para o banco.
+Com `site/config.js` vazio, o site abre como demonstração e nada sai do navegador. Na VPS, o `vps/preparar.sh` cria outro `config.js` fora da pasta do Git, com o endereço e a chave pública do banco, e é esse que o site usa.
 
 ## Atualizar as provas
 

@@ -130,5 +130,5 @@ Cópia de segurança do banco. Guarde fora da VPS e nunca no GitHub, porque tem 
 Desligar só o Insanos, sem apagar os dados:
 
 ```sh
-cd /opt/insanos/supabase && docker compose down
+cd /opt/insanos/supabase && docker compose --profile painel down
 ```
