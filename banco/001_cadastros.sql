@@ -1,5 +1,5 @@
 -- Banco do site Insanos Adventure (Supabase na VPS).
--- Rode este arquivo uma vez no SQL Editor do Studio. Pode rodar de novo sem perder dados.
+-- Rode uma vez, como mostra vps/GUIA.md. Pode rodar de novo sem perder dados.
 -- Cada pessoa só enxerga o próprio cadastro. Quem está em "organizadores" enxerga todos.
 begin;
 
@@ -105,7 +105,7 @@ create policy "criar favorito" on public.favoritos for insert to authenticated
 create policy "tirar favorito" on public.favoritos for delete to authenticated
   using (pessoa = (select auth.uid()));
 
--- "organizadores" não tem política: pela internet ninguém lê nem muda. Só pelo SQL Editor.
+-- "organizadores" não tem política: pela internet ninguém lê nem muda. Só por dentro da VPS.
 revoke all on public.cadastros, public.favoritos, public.organizadores from anon, authenticated;
 grant select, insert, update on public.cadastros to authenticated;
 grant select, insert, delete on public.favoritos to authenticated;

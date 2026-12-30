@@ -1,7 +1,22 @@
 # Complemento do Supabase para o site Insanos Adventure.
 # Copie para a pasta do Supabase e ligue com: sh run.sh config add insanos
+#
+# Liga só o que o site usa: banco, login, API e servidor web. O resto fica desligado
+# para caber junto com outros programas na VPS.
+#   Painel (Studio), quando precisar:  docker compose --profile painel up -d
+#   Desligar o painel depois:          docker compose --profile painel stop studio meta
 services:
+  db:
+    mem_limit: 1g
+
+  rest:
+    mem_limit: 256m
+
+  api-gw:
+    mem_limit: 256m
+
   auth:
+    mem_limit: 256m
     depends_on:
       emails:
         condition: service_started
@@ -15,18 +30,41 @@ services:
   emails:
     image: caddy:2-alpine
     restart: unless-stopped
+    mem_limit: 64m
     command: ["caddy", "file-server", "-r", "/emails", "--listen", ":80"]
     volumes:
       - ${INSANOS_DIR:?defina INSANOS_DIR no .env}/vps/emails:/emails:ro
 
   caddy:
+    mem_limit: 256m
+    depends_on: !override
+      api-gw:
+        condition: service_healthy
     environment:
       SITE_DOMAIN: ${SITE_DOMAIN:?defina SITE_DOMAIN no .env}
     volumes:
       - ${INSANOS_DIR}/site:/srv/insanos:ro
 
-  # O Supabase abre o banco para a internet por padrão. Aqui ele só atende dentro da VPS.
+  studio:
+    profiles: [painel]
+    mem_limit: 768m
+  meta:
+    profiles: [painel]
+    mem_limit: 256m
+
+  # O site não usa estes serviços.
+  realtime:
+    profiles: [completo]
+  storage:
+    profiles: [completo]
+  imgproxy:
+    profiles: [completo]
+  functions:
+    profiles: [completo]
+
+  # Se for ligado, o banco só atende dentro da VPS. O padrão do Supabase é abrir para a internet.
   supavisor:
+    profiles: [completo]
     ports: !override
       - 127.0.0.1:${POSTGRES_PORT}:5432
       - 127.0.0.1:${POOLER_PROXY_PORT_TRANSACTION}:6543

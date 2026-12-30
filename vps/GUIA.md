@@ -4,14 +4,16 @@ Este guia vale para uma VPS **sem outro programa usando as portas 80 e 443**. Se
 
 ## Antes de começar
 
-- Ubuntu ou Debian, com pelo menos 4 GB de memória (8 GB é melhor), 2 processadores e 40 GB de disco.
+- Ubuntu ou Debian, com pelo menos 1 GB de memória livre e 10 GB de disco livre. Aqui o Supabase roda enxuto, só com banco, login, API e servidor web. Nos testes ele usou cerca de 250 MB, e o painel, quando ligado, mais uns 400 MB. O Supabase completo pede 4 GB.
+- Um snapshot da VPS feito antes de começar, para poder voltar atrás.
 - Dois endereços apontando para o IP da VPS (registro A no DNS), por exemplo `insanos.seudominio.com.br` para o site e `api.seudominio.com.br` para o Supabase.
 - Portas 80 e 443 liberadas.
 - Uma conta de envio de e-mail (SMTP). Sem ela o código de login não chega a ninguém.
 
-Confira se as portas estão livres. Este comando não deve mostrar nada:
+Confira a memória livre (coluna `available`) e se as portas estão livres. O segundo comando não deve mostrar nada:
 
 ```sh
+free -h
 sudo ss -ltnp | grep -E ':(80|443) '
 ```
 
@@ -74,11 +76,15 @@ O certificado HTTPS é criado sozinho. Para conferir, este comando deve responde
 curl -I https://api.seudominio.com.br/auth/v1/
 ```
 
-O complemento `insanos` também fecha o banco de dados para a internet, que o Supabase deixa aberto por padrão.
+O complemento `insanos` deixa desligados os serviços que o site não usa e limita a memória de cada um, para não atrapalhar outros programas. O banco de dados não fica aberto para a internet.
 
 ## 5. Criar as tabelas
 
-Abra `https://api.seudominio.com.br` e entre com o usuário e a senha do painel (`sh run.sh secrets` mostra os dois). No **SQL Editor**, cole e rode o conteúdo de `banco/001_cadastros.sql`.
+```sh
+docker exec -i supabase-db psql -U postgres -v ON_ERROR_STOP=1 < ../site-insanos/banco/001_cadastros.sql
+```
+
+A última linha deve ser `COMMIT`.
 
 ## 6. Ligar o site ao banco
 
@@ -94,7 +100,13 @@ Abra o site, faça seu cadastro e confirme o código que chega no e-mail.
 
 ## 7. Virar organizador
 
-Depois de se cadastrar, troque o e-mail em `banco/002_organizador.sql` e rode no SQL Editor. Recarregue o site: o botão **Ver cadastros** aparece no rodapé.
+Depois de se cadastrar, rode com o seu e-mail no lugar do exemplo:
+
+```sh
+sed "s/troque@pelo-seu-email.com.br/voce@exemplo.com/" ../site-insanos/banco/002_organizador.sql | docker exec -i supabase-db psql -U postgres
+```
+
+Deve aparecer `INSERT 0 1`. Recarregue o site: o botão **Ver cadastros** aparece no rodapé.
 
 ## Dia a dia
 
@@ -102,6 +114,14 @@ Atualizar o site:
 
 ```sh
 cd /opt/insanos/site-insanos && git pull
+```
+
+Abrir o painel do Supabase, quando precisar. Ele fica no endereço da API, e `sh run.sh secrets` mostra o usuário e a senha. Desligue depois de usar:
+
+```sh
+cd /opt/insanos/supabase-project
+docker compose --profile painel up -d
+docker compose --profile painel stop studio meta
 ```
 
 Cópia de segurança do banco. Guarde fora da VPS e nunca no GitHub, porque tem dados pessoais:

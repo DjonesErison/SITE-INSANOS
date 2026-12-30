@@ -1,5 +1,5 @@
 -- Dá acesso à lista de cadastros. Primeiro a pessoa se cadastra no site,
--- depois troque o e-mail abaixo e rode no SQL Editor do Studio.
+-- depois rode com o e-mail dela, como mostra vps/GUIA.md.
 insert into public.organizadores (id)
 select id from auth.users where email = 'troque@pelo-seu-email.com.br'
 on conflict do nothing
