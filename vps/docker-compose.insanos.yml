@@ -1,0 +1,32 @@
+# Complemento do Supabase para o site Insanos Adventure.
+# Copie para a pasta do Supabase e ligue com: sh run.sh config add insanos
+services:
+  auth:
+    depends_on:
+      emails:
+        condition: service_started
+    environment:
+      GOTRUE_MAILER_TEMPLATES_CONFIRMATION: http://emails/codigo.html
+      GOTRUE_MAILER_SUBJECTS_CONFIRMATION: Seu código do Insanos Adventure
+      GOTRUE_MAILER_TEMPLATES_MAGIC_LINK: http://emails/codigo.html
+      GOTRUE_MAILER_SUBJECTS_MAGIC_LINK: Seu código do Insanos Adventure
+
+  # Entrega o modelo de e-mail para o serviço de login. Não fica exposto na internet.
+  emails:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: ["caddy", "file-server", "-r", "/emails", "--listen", ":80"]
+    volumes:
+      - ${INSANOS_DIR:?defina INSANOS_DIR no .env}/vps/emails:/emails:ro
+
+  caddy:
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:?defina SITE_DOMAIN no .env}
+    volumes:
+      - ${INSANOS_DIR}/site:/srv/insanos:ro
+
+  # O Supabase abre o banco para a internet por padrão. Aqui ele só atende dentro da VPS.
+  supavisor:
+    ports: !override
+      - 127.0.0.1:${POSTGRES_PORT}:5432
+      - 127.0.0.1:${POOLER_PROXY_PORT_TRANSACTION}:6543

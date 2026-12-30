@@ -1,0 +1,322 @@
+# dia e mês|nome|cidade|UF|distâncias em km|situação e prazo|valores|link|observação   (explicação no README)
+0901|6° Borússia Trail|Osório|RS||c||https://www.trailrunningbrasil.com.br/calendario/11468/1/6-borussia-trail-2027|
+1001|11ª Trail Run Extreme|Manaus|AM|5,10,21|e||ts:11a-edicao-trail-run-extreme-2027-89050|Todas as distâncias aparecem como esgotadas na página de inscrição.
+1001|Trail Rin 146|Peçanha|MG||c|||
+1001|2ª Corrida Off Road de Varpa|Tupã|SP||c|||Distrito de Varpa.
+1001|Circuito HB Trail Run, Circuito Espartano|Castanhal|PA|15|c|||Outro calendário traz a data de 21/03. Confirme com a organização.
+1601|Trilheiros Trail Run|Jaboatão dos Guararapes|PE|8,18,28|a10/01|8=185;18=199;28=219.90;Kids=80|ts:trilheiros-trail-run-88331|
+1601|Ecorun|Cabedelo|PB||c|||
+1701|Corridas de Montanha Fazenda Taboquinha|Brasília|DF|7,12,21,44|a|7=260;12=260;21=292;44=336;Caminhada 7=150|https://corridasdemontanha.com.br/eventos/taboquinha-2027|
+1701|Corrida São Sebastião|Afonso Cláudio|ES|5,10,24|a12/01|5=139.90;10=139.90;24=139.90|ts:corrida-sao-sebastiao-88864|Kids com camiseta esgotado.
+1701|Vida Corrida Trail Run|Marechal Deodoro|AL|6,12|c|6=119.90;12=119.90;Kids=99|https://www.realtiming.com.br/evento/vida-corrida-trail-run-2027|A página diz que as inscrições estão abertas, mas também mostra um aviso de inscrição desativada.
+1701|Caldinho Trail Run|Pitimbu|PB|6,11|c||https://www.race83.com.br/evento/2026/trail-run/caldinho-trail-run|
+1701|3ª Trail Run Uvas Fontana Maciel|Curitibanos|SC|6,12|a15/01|6=129;12=149|https://www.movnow.com.br/eventos/408-3-trail-run-uvas-fontana-maciel|2º lote. Para os 6 km, a página mostra dois valores (R$ 129 e R$ 149).
+1701|Corrida na Selva Brasil-França|Oiapoque|AP|5,10|c||https://esportecorrida.com.br/v3/evento.php?evt=2884|
+1701|Desafio Monte Nial|São Geraldo|MG||c|||
+1701|Trail Race Rio Preto|Rio Preto|MG||c|||
+1701|Corrida Caminho do Ouro|Cunha|SP||c|||
+2301|Macaé Sunset Run|Macaé|RJ|7|a|7=140|ts:macae-sunset-2027-88432|
+2301|2ª Marathon das Cachoeiras Trail Run|Prudentópolis|PR|7,14|l22/01||st:2o-marathon-das-cachoeiras-trail-run|
+2301|Eco Trail do Taim 100K|Rio Grande|RS|100|c|||
+2401|4ª Trail Run Mandirituba|Mandirituba|PR||c|v79.90|https://vamucorrer.com.br/corrida/4-trail-run-mandirituba-2027-2027-01-24|
+2401|Agreste Extremo, Etapa Serra|Araruna|PB|5,10,21|c||https://www.084sports.com.br/evento/2027/greste-extremo-etapa-serra|
+2401|Trail Run Paradise, 1ª etapa|Marechal Deodoro|AL|6,11,17|c||st:trail-run-paradise-2027-etapa-1|
+2401|Trilhas e Montanhas Passo de Torres|Passo de Torres|SC||c||https://trilhasemontanhas.com.br/|
+2401|ATR Alagoinhas Trail Run|Alagoinhas|BA||c|||
+2401|Circuito ZCM Trail Run|Valente|BA|3,5,10|c||https://centraldacorrida.com.br/evento/circuito-zcm-trail-run|
+2401|Corrida da Gruta de Iramaia|Iramaia|BA|5,10|a|5=90;10=90|https://momentomajestoso.com.br/evento/corrida-da-gruta-de-iramaia/|A página oficial mostra duas datas, 24/01 e 30/05. Confirme antes de se inscrever.
+3001|12º Desafio Rota do Vinho|Bituruna|PR|5,16|c|v140|st:12o-desafio-rota-do-vinho-bituruna-2027|
+3001|1º Quati Trail|Pato Branco|PR||c|||
+3101|Corridas de Montanha Campos do Jordão|Campos do Jordão|SP|10,16,23,44|a|10=228;16=228;23=260;44=304;Caminhada 10=120|https://corridasdemontanha.com.br/eventos/campos-do-jordao-2027|Preços válidos até a virada de lote em 09/01/2027.
+3101|TR Explore Bananeiras|Bananeiras|PB|10,18,27|a24/01|10=159;18=189;27=220;Kids=80|ts:tr-explore-bananeiras-2027-88923|
+3101|Rota do Fantasma|Itupeva|SP|8,16|c|g100|https://app.sprinta.com.br/event/3438686aa1715cb0f71|
+3101|Trilhas Secretas Trail Challenge Women|São Paulo|SP||c|g90||
+3101|Circuito Unimed Off Road Refúgio|Londrina|PR||c|||
+3101|Desafio Jungle Runners|Manacapuru|AM|8|a|8=95;8 com camisa=139.90|ts:desafio-jungle-runners-2027-89116|
+0602|12ª Corrida do Morro Chico Mendes|Ouro Preto do Oeste|RO|6,12|x||st:12a-corrida-e-caminhada-do-morro-chico-mendes-2027|
+0702|Paularun Carnarun|Mairiporã|SP||c|v89.99|https://vamucorrer.com.br/corrida/paularun-2027-carnarun-2027-02-07|
+0702|7ª Corrida Rústica Cabreúva Serra do Japi|Cabreúva|SP||c|||
+1402|Cacto Trail Run Carnaval|Local a confirmar|AL||c|||
+1402|Eco Trilha do Porco|Toledo|PR||c|||
+1402|Desafio no Cerrado 21km|Brasília|DF|6,10,21|c||https://centraldacorrida.com.br/evento/desafio-no-cerrado-21km|
+1402|1ª Trail Run Fire|Mondaí|SC|7|c||https://www.pfeventos.com.br/evento/2027/trail-run/1-trail-run-fire|
+1402|Jungle Bravos Trail Running|Rolim de Moura|RO||c|v99|https://vamucorrer.com.br/corrida/jungle-bravos-trail-running-2027-02-14|Outro calendário traz a data de 04/12. Confirme com a organização.
+1402|2ª Trail Running Circuito na Lama|Alto Jequitibá|MG||c|||
+2002|Pantanal Ultra|Aquidauana|MS|5,10,21,32,36,55,101|l21/01|5=140;10=145;21=210;32=235;36=235;55=280;101=390|https://www.kmaisclube.com.br/eventos/pantanal-ultra-2027/obMHliyrn1XkTg5Xb3cV|Valores do 1º lote.
+2002|UD Ultra Desafio Passa Quatro|Passa Quatro|MG|8,15,35,55|a|g239|https://minhasinscricoes.com.br/Evento/UDUltraDesafio-PassaQuatro-MG|Limite de 200 atletas por distância.
+2002|Macaxeira Backyard Ultra|Porto Velho|RO|Backyard|x||st:macaxeira-backyard-ultra-porto-velho-2027|
+2002|1ª Trail Coral|Analândia|SP||c|||
+2102|3º Desafio Pedra do Retiro|Borda da Mata|MG|8,18,27|c|g70|https://maisinscricoes.com.br/inscricoes/3o-desafio-pedra-do-retiro/|
+2102|5ª Trail Run Sertão|Várzea da Ema|PB|5,15,21|a31/01|5=79.90;15=79.90;21=79.90|https://correparaiba.com.br/5-edicao-da-trail-run-sertao-etapa-varzea-da-ema-pb|
+2102|30K Ponta do Papagaio|Palhoça|SC|6,10,15,30|a|6=170;10=170;15=170;30=170|ts:30k-ponta-do-papagaio-2027-87971|Kit básico. Há revezamento nos 30 km.
+2102|Butinada Trail, 1ª etapa|Jundiaí|SP|6,12,21|c||https://www.ravelisports.com.br/evento/butinada-trail-1-etapa-2026|
+2102|Rota do Pico, Rota Trail 4ª edição|Mairiporã|SP|7,15|a05/02|15=200;7 com camiseta=210;15 com camiseta=220|ts:rota-do-pico-etapa-rota-trail-4a-edicao-89244|
+2102|Cocal Run|Poços de Caldas|MG||c|||
+2102|Aputrail, 1ª etapa|Local a confirmar|AL|6,12|c||st:aputrail-2027-etapa-1|Data provável.
+2102|Inspira Eco Run Rodeio Bonito|Rodeio Bonito|RS||c|||
+2102|Trilhas e Montanhas Nova Roma do Sul|Nova Roma do Sul|RS||c||https://trilhasemontanhas.com.br/|
+2102|Desafio Parque do Ingá|Volta Redonda|RJ||c|||
+2102|Desafio dos Guarás|Bragança|PA||c|||
+2702|Joanópolis Ultramarathon|Joanópolis|SP|6,10,21,36,54,84|c||st:joanopolis-ultramarathon-2027|
+2702|Desafio GCR by MTDO|Governador Celso Ramos|SC|7,15|c||st:desafio-gcr-by-mtdo-2027|
+2702|São Bernardo Backyard|São Bernardo do Campo|SP|Backyard|a01/02|Backyard=295|https://www.movnow.com.br/eventos/405-sao-bernardo-backyard|
+2702|Trirex Endurance Trail Run, 1ª etapa|Brotas|SP|5,10,20,30,42|l23/02||st:trirex-trail-run-brotas-2027|
+2802|Discover Trail Witmarsum|Palmeira|PR|8,15,22|l22/02||st:discover-trail-witmarsum-2027|
+2802|2ª Barba Run|Poções|BA|7,18|a|7=120;18=120;Caminhada 4=90|https://www.races.com.br/2-edicao-barba-run|Data da página oficial. Calendários ainda mostram 06/03.
+2802|RTR Coronel Xavier Chaves|Coronel Xavier Chaves|MG||c|||
+2802|Circuito Trail Estações Três Forquilhas|Três Forquilhas|RS||c|||
+2802|Tríade Trail Run|Feira de Santana|BA||c|||
+2802|Trail dos Ventos|Caiçara do Rio do Vento|RN||c|||
+0403|Insanity Mountain Pico da Bandeira|Alto Caparaó|MG|5,6,7,12,27,42,55,80|l15/02||st:insanity-mountain-pico-da-bandeira-2027|O evento começa em 04/03 e há provas em 06/03.
+0403|Cambotas Trail Fest|Barão de Cocais|MG|6,11,17,27,45|l12/02|g180|st:cambotas-trail-fest-2027|O evento começa em 04/03 e há provas em 06/03.
+0603|Circuito Brigadeiro Trail, 1ª etapa|Rosário da Limeira|MG||c|||
+0603|Sertão Trail Run|Curvelo|MG||c|||
+0703|Zig Zag Trail Race|Dionísio Cerqueira|SC|10,25,50|c||https://www.quedasadventure.com.br/EVENTOS/index.php?id=104|
+0703|Trail One|Mairiporã|SP|8,16,26|a|8=189;16=199;Caminhada 5=144;Canicross 5=144|ts:trail-one-2027-89321|Kit sem camiseta.
+0703|Bunka Off Road|Lutécia|SP||c|||
+0703|Rapadura Trail Run|Pelotas|RS||c|||Monte Bonito.
+0703|Cascatrail Trail, Desafio das Matas|Cascavel|CE||c|||
+0703|HTR Trail Run Iararaka|Local a confirmar|RN||c|||
+1303|Imaruí Ultra Trail|Imaruí|SC|6,10,23,50|l07/03||https://www.onsportsoficial.com.br/evento/5618/imarui-ultra-trail-2027|
+1303|ETR Elements Trail Run|Bonito|PE|7,18,28,44|c||https://www.chipower.com.br/evento/2027/trail-run/elements-trail-run-2027|
+1303|WTR Floresta da Tijuca|Rio de Janeiro|RJ|6,13,21,42|a08/03|6=350;13=415;21=475;42=540|ts:wtr-floresta-da-tijuca-2027-88847|Kit básico, sem camisa.
+1303|DMTB Trail Run Imbassaí|Mata de São João|BA|7,10,15|a10/03|7=220;10=220;15=220|ts:dmtb27-desafio-mountain-bike-imbassai-89156|
+1303|Audax Trail Riozinho|Riozinho|RS||c|||
+1403|Corridas de Montanha Chapada dos Veadeiros|Cavalcante|GO|8,12,24,43|a|8=246;12=246;24=278;43=354;Caminhada 8=200|https://corridasdemontanha.com.br/eventos/chapada-dos-veadeiros-2027|
+1403|Praias Secretas Juréia Itatins|Peruíbe|SP|5,10,21|a10/02|5=240;10=260;21=280|ts:praias-secretas-jureia-itatins-trail-running-2027-88856|
+1403|Ultramacho Águas do Cerrado|Campo Verde|MT|6,12,21|a|6=245;12=265;21=285|https://inscricoes.ultramacho.com.br/events/365-ultramacho-aguas-do-cerrado-trail-run-2027|Lote promocional.
+1403|Circuito Capixaba de Montanhas Ubu Beach|Anchieta|ES||c|||
+1403|Taíba Trail Race|São Gonçalo do Amarante|CE||c|||
+1903|Indomit Columbia Pedra do Baú|São Bento do Sapucaí|SP|7,12,21,35,50,80|a01/02|7=399;12=650;21=E;35=990;50=1250;80=1450|ts:indomit-columbia-pedra-do-bau-2027-87146|
+1903|Mulas Backyard Ultra|Veranópolis|RS|Backyard|l14/03||https://www.youmovin.com.br/new/eventos/detalhes/8196|
+2103|IGT23K|Igaratá|SP|10,23,46|c|g154|st:igt23k-go-2027|
+2103|Trail Run Paradise, 2ª etapa|Local a confirmar|AL|6,12|c||st:trail-run-paradise-2027-etapa-2|Data provável.
+2103|Rastro Trail Massaguaçu|Birigui|SP|6|c||https://tvcomrunning.com.br/rastro-trail-massaguacu-birigui-sp|
+2103|Circuito Tribos, Etapa Jaguaretê|Santa Luzia do Pará|PA|10|c||https://esportecorrida.com.br/v3/evento.php?evt=2821|
+2103|21K Caminhos do Aguaí|Siderópolis|SC|21|c|||
+2103|Trilhas e Montanhas Nova Milano|Farroupilha|RS||c||https://trilhasemontanhas.com.br/|
+2703|Corrida Santa Trail|Mucugê|BA|7,14,21,42|a|7=160;14=185;21=200;42=280|https://www.races.com.br/corridasanta2027|Limite de 400 atletas.
+2803|Trilha Encantada|Alagoinhas|BA|5,10|a|5=79.90;10=79.90;Kids=65.90|ts:trilha-encantada-2027-86458|Kit só com número de peito.
+2803|Áttimos Trail Run|Presidente Figueiredo|AM||c|||Outro calendário traz a data de 11/04. Confirme com a organização.
+2803|Desafio Vertical, 1ª etapa|Local a confirmar|CE||c|||
+0204|The Hill Race|Quatro Barras|PR||c|||
+0304|Mountain Do Praia do Rosa|Imbituba|SC|5,11,20|c||https://www.sympla.com.br/evento/mountain-do-praia-do-rosa-2027/3615388|
+0304|ForrestRun Experience|Araxá|MG|6.5,16,30,47|a|6.5=210;16=250;30=290;47=310;Kids=35|https://www.rnsports.com.br/event-details/forrestrun-experience-2027|Kit light, 2º lote até 03/02/2027.
+0304|Viva Gonçalves Run|Gonçalves|MG|10,21|a15/03|10=239;21=269;5 rua=119|ts:viva-goncalves-run-2027-87344|
+0304|Resta Uma Backyard|Itupeva|SP|Backyard|c|g190|https://app.sprinta.com.br/event/34386869c4ae923060d|
+0304|LPTR Noturna Natividade da Serra|Natividade da Serra|SP|5,10|l10/03|g90|st:desafio-lptr-noturno-2027|
+0304|Mirante Trail|São Geraldo|MG|15,23|a|15=59;23=59|https://www.acarcorredores.com/events/mirante-trial-2027|Kit essencial, com chip e número. Vendas do lote atual até 31/12/2026.
+0304|Ouro Fino Ultra Trail|Campo Largo|PR||c|||Estância Ouro Fino.
+0404|Eu na Montanha, Formiga|Local a confirmar|SP||c|||
+0904|KTR Campos do Jordão|Campos do Jordão|SP|7,12,21,30,50,80|a|30=1000;50=1100;80=1200|https://www.xkrsports.com.br/inscricao/site/evento.php?cod=213|Só 30, 50 e 80 km aparecem para escolher na página de inscrição. Confirme a situação de 7, 12 e 21 km.
+1004|Até Cair as Pernas|Pelotas|RS|Backyard|c||https://www.youmovin.com.br/new/eventos/detalhes/8194|
+1104|No Limite Trail Run, 1ª etapa|Local a confirmar|AL|7,12|c||st:no-limite-trail-run-2027-etapa-1|Data provável.
+1104|UPP Trail Run|Santa Teresinha|BA|7,15,21|c||https://www.centraldasinscricoes.com.br/evento/2026/trail-run/upp-trail-run|
+1104|Desafios Furnas do Dionísio|Jaraguari|MS|7|c||https://www.kmaisclube.com.br/eventos/desafios-furnas-do-dionisio-2027/0yaD3xJCS5sA0phWEAKY|
+1104|Bichinho Trail Run|Tiradentes|MG||c|||
+1104|100% Trail Run|Livramento de Nossa Senhora|BA||c|||
+1104|Pratinha Eco Run|Iraquara|BA||c|||Fazenda Pratinha.
+1504|UMCC Ultramaratona Caminhos de Caravaggio|Farroupilha|RS|15,25,50,100,160,217|a||https://www.gringosevensports.com.br/ultramaratona-caminhos-de-caravaggio/|Provas de 15 a 17 de abril.
+1604|Corrida Trail Maracás|Maracás|BA||c|||
+1704|Expedition JaraguáSky|Jaraguá do Sul|SC|5,12,13,22,29,52|l17/03||st:expedition-jaraguasky-2027|
+1704|Desafio da Torre|Itajubá|MG|7,12|c|7=90;12=120;Uphill=50|https://www.portaldascorridas.com.br/event-details/desafio-da-torre-2027|Valores vistos em outubro de 2026.
+1704|Origem Ultra Trail Run Fest|São Roque de Minas|MG|Ultra|c|||São João Batista da Canastra.
+1704|Serra do Cabral Ultra Trail|Buenópolis|MG|Ultra|c|||
+1804|Mantiqueira Trail Run, 1ª etapa|Campos do Jordão|SP||c|||
+1804|Inspira Eco Run Nonoai|Nonoai|RS||c|||
+1804|Trilhas e Montanhas Nova Petrópolis|Nova Petrópolis|RS||c||https://trilhasemontanhas.com.br/|
+2304|Desafio Serra da Jiboia Ultra Trail|Santa Teresinha|BA|Ultra|c|||
+2304|Uprise Brasil Fonte Grande|Vitória|ES||c|||
+2404|Aparados Trail Run Leão Baio|São José dos Ausentes|RS|5,10,21|l07/03||https://www.onsportsoficial.com.br/evento/2027/trail-run/aparados-trail-run-edicao-leo-baio|
+2404|Desafio 28 Praias Costa Norte|Ubatuba|SP|7,14,21,42|c||st:desafio-28-praias-costa-norte-2027|
+2404|WOS Canastra Warriors Ultra Trail Run|Delfinópolis|MG|12,21,35,60|c||st:wos-canastra-warriors-ultra-trail-run-2027|
+2404|Brou Trail Run Mariana|Mariana|MG||c|||
+2504|Desafio Geoparque Uberaba, Etapa Dino|Uberaba|MG|5,19|a|5=99.90;19=109.90|https://sportbro.com.br/v3/desafio-geoparque-2027-etapa-1-dino-trail-run|
+2504|Urban Trail Run Pedra Grande|São Paulo|SP|8,15|a16/04|8=119.90;15=119.90;8 com camiseta=239.90;15 com camiseta=239.90|ts:urban-trail-run-pedra-grande-88810|
+2504|GBC Trail Run Botucatu|Botucatu|SP||c|||
+2504|Carazinho Trail Run|Carazinho|RS||c|||
+2504|12ª Liga Cariri|Juazeiro do Norte|CE||c|||
+0105|Mons Ultra Trail Urubici|Urubici|SC|12,25,50|a09/04|12=340;25=500;50=690|ts:mons-ultra-trail-urubici-2027-87392|
+0105|Bocaina Park Trail|Araxá|MG|8,18,28,45,70|a25/04|8=280;18=345;28=390;45=440;70=680;Kids=70|https://www.rnsports.com.br/event-details/bocaina-park-trail-2027-8-edicao|Valores do 3º lote.
+0105|Haka Trail|Passa Quatro|MG|7,14,23|c||st:haka-trail-2027|
+0105|WTR Arraial do Cabo|Arraial do Cabo|RJ|6,10,21,30|a26/04|6=330;10=360;21=410;30=460|ts:wtr-arraial-do-cabo-2027-88848|Kit básico, sem camisa.
+0205|Dinossauros Trail Run|Santa Rita do Sapucaí|MG|9.8,20.4|c||https://www.portaldascorridas.com.br/event-details/dinossauros-trail-run-2027|
+0205|Trail Race Fast Rota Imperial|Viana|ES|7,12,23|a|7=149.90;12=169.90;23=219.90|https://suainscricao.com/evento/trail-race-etapa-rota-imperial-viana-es|Kit básico para 7 e 12 km. Nos 23 km a página mostra R$ 249,90 no básico e R$ 219,90 no premium, confirme antes de pagar.
+0205|Caveiras Trail Pouso Alegre Reverso|Local a confirmar|SP||c|||
+0205|21K do Conde|Conde|PB|21|c|||
+0205|Caruaru Trail Brejo Novo|Caruaru|PE||c|||
+0705|Base Vertical Ibicoara|Ibicoara|BA|7,14,25,60,110|c||https://basetickets.com.br/events/base-vertical-ibicoara-2027|Provas em 7 e 8 de maio.
+0805|UD Ultra Desafio Morungaba|Morungaba|SP|11,25,50|c|g329|st:ud-ultra-desafio-morungaba-2027|
+1405|Savage Trail Run|Paraisópolis|MG|6,13,18,28,38,45|c||st:savage-trail-run-paraisopolis-2027|
+1405|Pedra Grande Ultra Trail Challenge|Atibaia|SP|7,15,25,35,55,80|c|g329|st:pedra-grande-ultra-trail-challenge-2027|
+1405|TRUN Series Pipa|Tibau do Sul|RN||c|||Praia da Pipa.
+1505|TRAC Movement is Trail|Antônio Carlos|SC|5,10,21,50|l19/04|g139|https://www.onsportsoficial.com.br/evento/2027/trail-run/trac-2027-movement-is-trail|
+1505|BRLOS Itupeva|Itupeva|SP|Backyard|c||https://app.sprinta.com.br/event/3438686aba58a99b333|
+1505|Pantanal Marathon|Local a confirmar|MS||c|||Baía das Pedras.
+1605|Corridas de Montanha Salto Corumbá|Corumbá de Goiás|GO|6,11,19,45|a|6=270;11=270;19=310;45=354;Caminhada 6=200|https://corridasdemontanha.com.br/eventos/salto-corumba-2027|Nova data. Preços válidos até 29/01/2027.
+1605|Desafio da Floresta|Rio Claro|SP|5,10,21,42|a|5=89.90;10=89.90;21=89.90;42=89.90;Caminhada=79.90|ts:desafio-da-floresta-88340|Kit sem camiseta.
+1605|LPTR Taubaté|Taubaté|SP|6,12|c|g130|https://estounessa.com.br/#/evento/2-edicao-desafio-lptr-taubate-2027|
+1605|Trilhas e Montanhas Imigrante|Imigrante|RS||c||https://trilhasemontanhas.com.br/|
+2005|KTR Ultra Trail Serra da Canastra|Delfinópolis|MG|25,50,100|c|25=3390;50=3390;100=3390|https://xkrsports.com.br/ktrcanastra/|O calendário Somos Trail indica encerradas, mas a página oficial ainda mostra o botão de inscrição. Valor inclui a experiência de acampamento.
+2205|Rio do Rastro Marathon|Lauro Müller|SC|12,25,42|c||st:rio-do-rastro-marathon-2027|
+2205|Ultramacho Senta a Púa|Chapada dos Guimarães|MT|7,14,21,42|a|7=245;14=265;21=285;42=300|https://inscricoes.ultramacho.com.br/events/366-ultramacho-senta-a-pua-trail-run-2027|Lote promocional. Provas em 22 e 23 de maio.
+2205|Brigadeiro Trail Fervedouro|Fervedouro|MG||c|||
+2205|Audax Trail Nova Petrópolis|Nova Petrópolis|RS||c|||
+2305|NTK Trail by Mountain Festival|São Bento do Sapucaí|SP|8,13,21|a|8=239;13=289;21=359|ts:ntk-trail-by-mountain-festival-88464|
+2305|Circuito Trail Estações Rolante|Rolante|RS||c|||
+2305|Desafio Vertical, 2ª etapa|Local a confirmar|CE||c|||
+2305|Trail Run Paradise, 3ª etapa|Local a confirmar|AL||c|||
+2305|Adventure Race Cachoeira do Girassol|Local a confirmar|GO||c|||
+2305|Arena Cross Race Trail, Etapa Caveira|Ariquemes|RO||c|||
+2605|KTR Ultra Trail Serra da Canastra, 2ª turma|Delfinópolis|MG|Ultra|c||https://xkrsports.com.br/ktrcanastra/|
+2705|Ultra do Vulcão|Poços de Caldas|MG|5,30,58,110,350|a29/04||ts:ultra-do-vulcao-2027-89028|Provas de 27 a 30 de maio.
+2905|Ultra Guaraqueçaba|Guaraqueçaba|PR|52,80,100,126|a24/05|52=400;80=450;100=480;126=500|https://www.correrenadar.com.br/evento/ultra-guaraquecaba-126k-80k-52k-42k/|1º lote até 05/03/2027.
+3005|RTR Resende Costa, 1ª etapa|Resende Costa|MG||c|||
+3005|Trail Run Mountain Serra da Boa Esperança|Boa Esperança|MG||c|||
+3005|Vale da Tortura Trail|Criciúma|SC||c|||
+0406|Evolution Itatiaia National Park|Itatiaia|RJ|7,12,21,42,65,100|c||st:evolution-itatiaia-national-park-2027|
+0506|Brou Trail Nova Lima|Nova Lima|MG||c|||
+0506|Guaba Trail Run|Guabiruba|SC||c|||
+0606|4ª Trail Run Serra Alta|São Bento do Sul|SC|7,12,21,46|l29/05||st:4a-trail-run-serra-alta-2027|
+0606|8ª Corrida nos Olivais|Maria da Fé|MG|7,14,21,42|a|7=80;14=100;21=120;42=160|https://www.portaldascorridas.com.br/event-details/8-corrida-nos-olivais-2027|Valores do 1º lote.
+0606|Serrinha Trail Run|Serrinha|BA||c|||
+0606|Cacto Trail Run Arraial dos Cangaceiruns|Marechal Deodoro|AL||c|||
+1206|Desafio Maiandeua, Etapa Lá na Ilha|Maracanã|PA|12|c||https://jrticket.store/eventos/desafio-maiandeua-etapa-la-na-ilha-8g86|
+1206|Jalapão Ultramarathon|Mateiros|TO|Ultra|c|||Local aproximado, região do Jalapão.
+1306|2ª Corrida de Montanha O Desafio da Pedreira|Passa Vinte|MG||c|||
+1306|Triângulo Trail Run|Uberaba|MG||c|||
+1306|Corridas de Montanha Casa na Rocha|São José dos Campos|SP||c||https://corridasdemontanha.com.br/|
+1306|Inspira Eco Run Getúlio Vargas|Getúlio Vargas|RS||c|||
+1306|Circuito Unimed Off Road Selva|Londrina|PR||c|||
+1906|Ultra Brigadeiro|Araponga|MG|7,25,35|a|7=129;25=189;35=229;Kids=49|ts:ultra-brigadeiro-2027-88732|
+1906|A Maldição do Corpo Seco|São Bento do Sapucaí|SP||c|||
+1906|PDR Mountain Challenge|Paulo Lopes|SC||c|||
+1906|Desafio Serra dos Matões|Pedro II|PI||c|||
+2006|6ª LPTR Fazenda Ekotá Stella Silvia|Tremembé|SP|4,7,16,21|a|4=220;7=280;16=350;21=430|ts:6a-edicao-lptr-fazenda-ekota-stella-silvia-88878|
+2006|Desafio Serra do Padeiro|Guarani|MG||c|||
+2006|Trilhas e Montanhas São Vendelino|São Vendelino|RS||c||https://trilhasemontanhas.com.br/|
+2006|Corrida Trail Trilha das Bruxas|São Pedro de Alcântara|SC||c|||
+2006|Loucos por Montanha Maromba|Itatiaia|RJ||c|||Maromba, região de Visconde de Mauá.
+2606|Nuts Trail Run|Passa Quatro|MG|5,8,15|a|5=219;8=249;15=299|ts:nuts-trail-run-88549|Prova noturna.
+2606|Serra dos Alves Trail Run|Itabira|MG||c|||Serra dos Alves.
+2606|Guarulhos Ultramarathon|Guarulhos|SP|Ultra|c|||
+2606|TRS Morrinhos do Sul Cânion Ultra Trail|Morrinhos do Sul|RS|Ultra|c|||
+2606|Insanity Mountain Forno Grande|Castelo|ES||c|||
+2606|WTR Agulhas Negras|Itatiaia|RJ||c|||
+2706|Royal Trail Running Galo Véio|Mariana|MG||c|||
+2706|HTR Trail Run Peba|Local a confirmar|RN||c|||
+2706|Mountain Do Chapada dos Veadeiros|Alto Paraíso de Goiás|GO||c|||
+0207|Espinhaço Xtreme Ultra Trail|Diamantina|MG|10,16,24,50,80|a||https://www.sympla.com.br/evento/espinhaCo-xtreme-ultra-trail/3584843|Provas principais em 3 de julho.
+0307|III Festival de Trail Run Esquece o Pace|Ouro Preto|MG||c|||
+0307|Uprise Brasil Domingos Martins|Domingos Martins|ES||c|||
+0407|Terras Altas Trail Run|Itamonte|MG|7,15,25,35,55|a|7=350;15=500;25=600;35=700;55=900|ts:terras-altas-trail-run-2027-88543|Alguns calendários indicam início do evento em 01/07.
+0407|Eu na Montanha, Abelha|Local a confirmar|SP||c|||
+0807|UAI Ultramaratona Internacional dos Anjos|Passa Quatro|MG|25,55,100,140,170,235,470|c|g649|st:uai-ultramaratona-internacional-dos-anjos-2027|
+1007|Mountain Do Costão do Santinho|Florianópolis|SC|5,9,21,42|c||https://www.sympla.com.br/evento/mountain-do-costao-do-santinho-2027/3615498|
+1007|Xingó Trail Run|Canindé de São Francisco|SE|11,21,35,50|c||https://esportemaster.net.br/eventos/xingo-trail-run-2027|Evento em 9 e 10 de julho.
+1007|Circuito Brigadeiro Trail, 2ª etapa|Miradouro|MG||c|||
+1007|Serra do Cruzeiro|Patrocínio|MG||c|||
+1007|Audax Trail, 3ª etapa|Local a confirmar|RS||c|||
+1107|Circuito Trail Estações Cambará do Sul|Cambará do Sul|RS||c|||
+1707|KTA Trail, Etapa Sinimbú|Cataguases|MG|6,12,21|a||https://www.atletis.com.br/evento/kta-trail-etapa-sinimbu-2027-6415|
+1707|Ultramaratona dos Perdidos|Tijucas do Sul|PR|13,27,50|a17/06|13=194;27=244;50=344|ts:ultramaratona-dos-perdidos-2027-88586|1º lote até 02/02/2027.
+1707|7ª Guará Trail Run|Águas da Prata|SP|5,10,18,25,42|a|5=140;10=200;18=220;25=240;42=350|ts:7a-etapa-guara-trail-run-2027-88389|
+1707|3ª O Castelo Trail Run|São Roque|SP|8,15,25|c||https://www.ravelisports.com.br/evento/2027/trail-run/3-edicao-o-castelo-trail-run|
+1807|Corridas de Montanha Pico das Cabras|Campinas|SP||c||https://corridasdemontanha.com.br/|
+1807|LPTR Morro do Camelo|Pindamonhangaba|SP||c|g210||
+1807|Trilhas e Montanhas Sertão Santana|Sertão Santana|RS||c||https://trilhasemontanhas.com.br/|
+1807|Costa Esmeralda Trail|Porto Belo|SC||c|||
+1807|Rio de Contas Trail|Rio de Contas|BA||c|||
+1807|Trail Run Paradise, 4ª etapa|Local a confirmar|AL||c|||
+2407|Campo Base Trail Run|Santo Antônio do Pinhal|SP||c|||
+2507|Ultramacho Rondonópolis|Rondonópolis|MT|7,12,21|a|7=245;12=265;21=285|https://inscricoes.ultramacho.com.br/events/367-ultramacho-rondonopolis-carima-trail-run-2027|Lote promocional.
+2507|Ragnarok Trail Run|Severiano de Almeida|RS||c|||
+2507|Tropa Bruta Trail Run|Joinville|SC||c|||
+2507|Cascatrail Trail, Desafio das Águas|Cascavel|CE||c|||
+2507|Callango Epic Ipê Amarelo|Local a confirmar|DF||c|||
+3107|Brou Trail Run Rio Acima|Rio Acima|MG||c|||
+0108|RTR Ritápolis|Ritápolis|MG||c|||
+0108|Desafio Vertical, 3ª etapa|Local a confirmar|CE||c|||
+0708|Paulo Lopes Trail Run|Paulo Lopes|SC|5,10,21|c||https://www.onsportsoficial.com.br/evento/6107/paulo-lopes-trail-run-2027|
+0708|Serra dos Eucaliptos Ultramarathon Trail|Biritiba Mirim|SP|16,37,60|a|16=139;37=170;60=249|https://www.inscricoesxtreme.com.br/shop/product/serra-dos-eucaliptos-ultra-trail-60k-2027|
+1108|La Misión Brasil|Passa Quatro|MG|7,15,25,35,55,80,110|c||st:la-mision-brasil|Evento de 11 a 15 de agosto, na Serra Fina.
+1508|Inspira Eco Run Marcelino Ramos|Marcelino Ramos|RS||c|||
+1508|Trilhas e Montanhas Antônio Prado|Antônio Prado|RS||c||https://trilhasemontanhas.com.br/|
+2108|Circuito Brigadeiro Trail, 3ª etapa|Ervália|MG||k|||
+2108|Ultramaratona Sergipe|Aracaju|SE|5,10,30,50,70,100|c||st:ultramaratona-sergipe-2027|
+2208|Corridas de Montanha Serra da Canastra|São Roque de Minas|MG||c||https://corridasdemontanha.com.br/|Distrito de São José do Barreiro. Local a confirmar com a organização.
+2808|Insanity Mountain Chapada dos Veadeiros|Alto Paraíso de Goiás|GO||c|||Local aproximado, região da Chapada.
+2908|Ataque ao Pico do Gavião|Águas da Prata|SP||c|||
+2908|Discover Trail Marumbi|Morretes|PR||c|||
+2908|TR Explore Guarabira|Guarabira|PB||c|||
+0509|Trail da Independência|Ubatuba|SP||c|||
+0509|HTR Trail Run Apereá|Local a confirmar|RN||c|||
+1009|TRUN Series Bananeiras|Bananeiras|PB||c|||
+1109|WTR Rota Vulcânica|Poços de Caldas|MG|9,17,24|a|17=410;24=460;Desafio Vertical=170;Kids=50|ts:wtr-rota-vulcanica-2027-88850|Kit básico, sem camisa. O valor dos 9 km não apareceu na consulta.
+1109|Trirex Endurance Trail Run, 2ª etapa|Brotas|SP||c|||
+1109|Brou Trail Arraial d'Ajuda|Porto Seguro|BA||c|||Arraial d'Ajuda.
+1109|Desafio Rota da Baleia|Laguna|SC||c|||
+1109|Mountain Do Fernando de Noronha|Fernando de Noronha|PE||c|||
+1209|19ª Corrida Ecológica do Sana e Maratona Trail|Macaé|RJ|7,15,42|a|7=69;15=69|ts:19a-corrida-ecologica-do-sana-maratona-trail-2026-88783|Kit econômico. Arraial do Sana.
+1209|Trilhas e Montanhas Morro Gaúcho|Arroio do Meio|RS||c||https://trilhasemontanhas.com.br/|
+1809|Wine Run Vale dos Vinhedos|Monte Belo do Sul|RS||c|||
+1909|UTVJ Ultra Trail Vale do Jordão|Guarapuava|PR|10,20,36,60|c||st:ultra-trail-vale-do-jordao-2027|
+1909|Corridas de Montanha Mairiporã|Mairiporã|SP||c||https://corridasdemontanha.com.br/|
+1909|Circuito Trail Estações Vale Real|Vale Real|RS||c|||
+1909|Ultramacho Chapada 21K|Chapada dos Guimarães|MT|21|c|||
+2309|Paraty Brazil by UTMB|Paraty|RJ|7,10,17,25,34,55,100|a|7=282;10=423;17=564;25=705;34=846;55=1222;100=1504|https://paraty.utmb.world/registrations|Provas de 23 a 26 de setembro. O preço sobe até o valor final de cada prova.
+2509|Lençóis Maranhenses Trail|Santo Amaro do Maranhão|MA||c|||
+2509|Audax Trail, 4ª etapa|Local a confirmar|RS||c|||
+2609|Eu na Montanha, Gafanhoto|Local a confirmar|SP||c|||
+2609|Trail Run Paradise, 5ª etapa|Local a confirmar|AL||c|||
+2609|Mountain Do Selva Amazônica|Local a confirmar|AP||c|||
+0210|28 Praias Kailash Costa Central|Ubatuba|SP||c|||
+0210|Pedra do Estado Trail Run|Eugenópolis|MG||c|||
+0310|Desafio Future is Nature Trail Run|Pompéu|MG||c|||
+0310|Desafio Vertical, 4ª etapa|Local a confirmar|CE||c|||
+0910|TRD Trail Run do Descobrimento|Santa Cruz Cabrália|BA|7,12,21,45,60|a|7=285;12=355;21=395;45=485;60=555;Caminhada 3=70|https://www.races.com.br/trail-run-do-descobrimento-2027|Nova data. Alguns calendários ainda mostram 27/02.
+0910|X-Treme Run Ultra Trail Gramado|Gramado|RS|7,16,25,55|l20/09||st:x-treme-run-ultra-trail-2027|
+0910|PTR Project Trail Run Serra Negra|Bezerros|PE||c|g60||
+1010|Alagoa Trail Run|Alagoa|MG||c|||
+1510|Columbia Indomit Bombinhas|Bombinhas|SC||c|||
+1610|Terras Raras Trail Run|Araxá|MG|7,12,21,42|a|7=180;12=210;21=260;42=290;Kids=90|https://www.rnsports.com.br/event-details/terras-raras-trail-run-2027|Lote promocional até 31/12/2026.
+1610|Ultra BM|Bertioga|SP|42,75|c||st:ultra-bm-2027|
+1610|Trail Run Serra da Bodoquena|Bonito|MS||c|||Outro calendário traz a data de 05/09. Confirme com a organização.
+1710|Corridas de Montanha Pico dos Pireneus|Cocalzinho de Goiás|GO||c||https://corridasdemontanha.com.br/|
+1710|Trilhas e Montanhas Garibaldi|Garibaldi|RS||c||https://trilhasemontanhas.com.br/|
+1710|Caatinga Trail, Etapa Cigarra|Vitória da Conquista|BA||c|||
+2310|Brou Trail Run Espinhaço|Conceição do Mato Dentro|MG||c|||
+2310|XC Run Búzios|Armação dos Búzios|RJ||c|||
+2410|Mantiqueira Trail Run, 2ª etapa|Campos do Jordão|SP||c|||
+2410|Sapuca Trail|Sapucaia do Sul|RS|7,14,27,44|c||https://www.apuracrono.com.br/evento/4941/sapuca-trail-2027|
+2410|Inspira Eco Run Erechim|Erechim|RS||c|||
+3010|Cacto Trail Run Lual|Local a confirmar|AL||c|||
+3110|RTR Resende Costa, 2ª etapa|Resende Costa|MG||c|||
+3110|Circuito Unimed Off Road Pedreira|Londrina|PR||c|||
+0611|KTR Ilhabela|Ilhabela|SP||c|||
+0611|WTR Campos do Jordão|Campos do Jordão|SP|6,19,36,56|a01/11|19=410;36=460;56=640;Kids=50|ts:wtr-campos-do-jordao-2027-88851|Kit básico, sem camisa. O valor dos 6 km não apareceu na consulta.
+0611|Circuito Trail Estações Sapiranga|Sapiranga|RS||c|||
+0711|TR Explore Areia|Areia|PB|10,18,27,53|l01/11||st:tr-explore-areia-2027|
+1111|Mons Ultra Trail Nova Trento|Nova Trento|SC|Ultra|c|||
+1211|Desafio Delta do Parnaíba|Luís Correia|PI||c|||
+1411|UTCD Ultra Trail Chapada Diamantina|Mucugê|BA|7,15,22,45,65,85|a21/10|7=335;15=395;22=467.50;45=610;65=675;85=800|https://www.sympla.com.br/evento/ultra-trail-chapada-diamantina-utcd-2027/3670947|Valores do 2º lote, até 17/02/2027.
+1411|Caveiras Trail, Etapa Pedra Branca|Local a confirmar|SP||c|||
+1411|HTR Trail Run Pitu|Local a confirmar|RN||c|||
+1411|Callango Epic Caliandra|Local a confirmar|DF||c|||
+2011|Desafio Vertical, 5ª etapa|Local a confirmar|CE||c|||
+2011|Insanity Mountain Mestre Álvaro|Serra|ES||c|||Outro calendário traz a data de 26/06. Confirme com a organização.
+2111|Concórdia Trail|Concórdia|SC||c|||
+2111|Trilhas e Montanhas Carlos Barbosa|Carlos Barbosa|RS||c||https://trilhasemontanhas.com.br/|
+2711|Corridas de Montanha Jalapão|Mateiros|TO||c||https://corridasdemontanha.com.br/|Data divulgada pela organização. Um calendário ainda mostra 20/11.
+2711|Mountain Do Pantanal|Rio Verde de Mato Grosso|MS||c|||
+2711|Audax Trail, 5ª etapa|Local a confirmar|RS||c|||
+2811|Ultramacho Transpantaneira|Poconé|MT|6,12,21|a|6=245;12=265;21=285|https://inscricoes.ultramacho.com.br/events/369-ultramacho-transpantaneira-trail-run-2027|Lote promocional.
+2811|Troca Trail|Cajamar|SP|Revezamento 6 h|a06/10|Dupla (total)=550;Trio (total)=825|https://www.movnow.com.br/eventos/411-troca-trail|Prova de revezamento, valor por equipe.
+2811|Loucos por Montanha Serra da Mantiqueira|Itamonte|MG||c|||
+2811|Trail Run Paradise, 6ª etapa|Local a confirmar|AL||c|||
+0412|Desafio 28 Praias, Etapa Lua|Ubatuba|SP||c|||
+1112|Boi Preto Ultra|Brumadinho|MG|Ultra|c|||Casa Branca.
+1212|Eu na Montanha, Borboleta|Local a confirmar|SP||c|||
+1212|Capivara Run|Coronel José Dias|PI||c|||Região da Serra da Capivara.
+1212|Cascatrail Trail Ultramaratona|Local a confirmar|CE|Ultra|c|||
+1912|Cacto Trail Run Natal|Local a confirmar|AL||c|||
