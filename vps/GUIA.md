@@ -68,26 +68,17 @@ A última linha deve ser `COMMIT`.
 
 ## 5. Publicar pelo Caddy
 
-Guarde uma cópia do Caddyfile e acrescente uma linha no fim dele:
-
 ```sh
-cp /etc/caddy/Caddyfile /etc/caddy/Caddyfile.antes-insanos
-cp /opt/insanos/insanos.caddy /etc/caddy/insanos.caddy
-printf '\nimport /etc/caddy/insanos.caddy\n' >> /etc/caddy/Caddyfile
-systemctl reload caddy
+sh /opt/insanos/site-insanos/vps/publicar.sh
 ```
 
-O `reload` não derruba os outros sites. Se houver erro na configuração, o Caddy recusa e continua com a anterior. O certificado HTTPS é criado sozinho. Para conferir, este comando deve responder `401`:
+O comando confere se os endereços já existem no DNS, guarda uma cópia do Caddyfile e recarrega o Caddy, sem derrubar os outros sites. Se o Caddy recusar a mudança, ele volta tudo como estava. O certificado HTTPS é criado sozinho. Para conferir, este comando deve responder `401`:
 
 ```sh
 curl -sI https://api-insanos.seudominio.com.br/auth/v1/ | head -1
 ```
 
-Confira também se os seus outros sites continuam abrindo. Para desfazer esta etapa:
-
-```sh
-cp /etc/caddy/Caddyfile.antes-insanos /etc/caddy/Caddyfile && systemctl reload caddy
-```
+Confira também se os seus outros sites continuam abrindo.
 
 ## 6. Virar organizador
 
@@ -106,6 +97,14 @@ Atualizar o site:
 ```sh
 git -C /opt/insanos/site-insanos pull
 ```
+
+Trocar de domínio. Crie antes os dois registros A do endereço novo:
+
+```sh
+sh /opt/insanos/site-insanos/vps/trocar-endereco.sh insanos.novodominio.com.br api-insanos.novodominio.com.br
+```
+
+Os cadastros e favoritos continuam no banco. Cada pessoa só precisa entrar de novo, porque o navegador guarda o login por endereço. Se o e-mail de envio também mudar, ajuste as linhas `SMTP_` do `.env` antes. O endereço antigo deixa de funcionar.
 
 Abrir o painel do Supabase, quando precisar. Ele não fica na internet. Ligue na VPS:
 
