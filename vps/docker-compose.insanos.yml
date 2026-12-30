@@ -1,22 +1,35 @@
 # Complemento do Supabase para o site Insanos Adventure.
-# Copie para a pasta do Supabase e ligue com: sh run.sh config add insanos
+# O vps/preparar.sh copia este arquivo para a pasta do Supabase e já o deixa ligado.
 #
-# Liga só o que o site usa: banco, login, API e servidor web. O resto fica desligado
-# para caber junto com outros programas na VPS.
+# Pensado para uma VPS que já tem outros sistemas, inclusive outros Supabases:
+#   - tudo aqui se chama insanos-*, com rede e dados próprios;
+#   - só uma porta é aberta, e só para dentro da VPS (127.0.0.1);
+#   - quem atende a internet é o Caddy que já existe na VPS;
+#   - cada serviço tem limite de memória.
+#
+# Liga só o que o site usa: banco, login e API.
 #   Painel (Studio), quando precisar:  docker compose --profile painel up -d
 #   Desligar o painel depois:          docker compose --profile painel stop studio meta
+name: insanos
+
 services:
   db:
-    mem_limit: 1g
+    container_name: insanos-db
+    mem_limit: 512m
 
   rest:
-    mem_limit: 256m
+    container_name: insanos-rest
+    mem_limit: 128m
 
   api-gw:
-    mem_limit: 256m
+    container_name: insanos-api
+    mem_limit: 128m
+    ports: !override
+      - 127.0.0.1:${API_GW_HTTP_PORT:?defina API_GW_HTTP_PORT no .env}:8000
 
   auth:
-    mem_limit: 256m
+    container_name: insanos-auth
+    mem_limit: 128m
     depends_on:
       emails:
         condition: service_started
@@ -28,6 +41,7 @@ services:
 
   # Entrega o modelo de e-mail para o serviço de login. Não fica exposto na internet.
   emails:
+    container_name: insanos-emails
     image: caddy:2-alpine
     restart: unless-stopped
     mem_limit: 64m
@@ -35,36 +49,29 @@ services:
     volumes:
       - ${INSANOS_DIR:?defina INSANOS_DIR no .env}/vps/emails:/emails:ro
 
-  caddy:
-    mem_limit: 256m
-    depends_on: !override
-      api-gw:
-        condition: service_healthy
-    environment:
-      SITE_DOMAIN: ${SITE_DOMAIN:?defina SITE_DOMAIN no .env}
-    volumes:
-      - ${INSANOS_DIR}/site:/srv/insanos:ro
-
   studio:
+    container_name: insanos-studio
     profiles: [painel]
     mem_limit: 768m
   meta:
+    container_name: insanos-meta
     profiles: [painel]
     mem_limit: 256m
 
   # O site não usa estes serviços.
   realtime:
+    container_name: insanos-realtime
     profiles: [completo]
   storage:
+    container_name: insanos-storage
     profiles: [completo]
   imgproxy:
+    container_name: insanos-imgproxy
     profiles: [completo]
   functions:
+    container_name: insanos-functions
     profiles: [completo]
-
-  # Se for ligado, o banco só atende dentro da VPS. O padrão do Supabase é abrir para a internet.
   supavisor:
+    container_name: insanos-pooler
     profiles: [completo]
-    ports: !override
-      - 127.0.0.1:${POSTGRES_PORT}:5432
-      - 127.0.0.1:${POOLER_PROXY_PORT_TRANSACTION}:6543
+    ports: !reset []

@@ -1,109 +1,100 @@
 # Colocar o site e o Supabase na VPS
 
-Este guia vale para uma VPS **sem outro programa usando as portas 80 e 443**. Se ela já tem painel ou outros sites (Coolify, EasyPanel, Nginx, n8n), pare aqui: as etapas 3 e 4 mudam.
+Este guia vale para uma VPS que **já tem outros sistemas**, com o Caddy instalado direto no Ubuntu e atendendo as portas 80 e 443. O Insanos ganha um Supabase só dele, com nomes, rede, dados e porta próprios, e entra na internet pelo Caddy que já existe.
+
+> Não use o instalador padrão do Supabase nesta VPS. Ele dá aos contêineres os mesmos nomes de qualquer outro Supabase e pode trocar ou parar o que já está rodando.
 
 ## Antes de começar
 
-- Ubuntu ou Debian, com pelo menos 1 GB de memória livre e 10 GB de disco livre. Aqui o Supabase roda enxuto, só com banco, login, API e servidor web. Nos testes ele usou cerca de 250 MB, e o painel, quando ligado, mais uns 400 MB. O Supabase completo pede 4 GB.
-- Um snapshot da VPS feito antes de começar, para poder voltar atrás.
-- Dois endereços apontando para o IP da VPS (registro A no DNS), por exemplo `insanos.seudominio.com.br` para o site e `api.seudominio.com.br` para o Supabase.
-- Portas 80 e 443 liberadas.
-- Uma conta de envio de e-mail (SMTP). Sem ela o código de login não chega a ninguém.
+- Faça um snapshot da VPS, para poder voltar atrás.
+- Tenha dois endereços apontando para o IP da VPS (registro A no DNS), por exemplo `insanos.seudominio.com.br` para o site e `api-insanos.seudominio.com.br` para o banco.
+- Tenha uma conta de envio de e-mail (SMTP). Sem ela o código de login não chega a ninguém.
+- Deixe 1 GB de memória livre. Nos testes o Insanos usou de 180 a 250 MB, e o painel, quando ligado, mais uns 400 MB.
 
-Confira a memória livre (coluna `available`) e se as portas estão livres. O segundo comando não deve mostrar nada:
+Rode os comandos como `root`.
+
+## 1. Conferir a VPS e baixar o site
 
 ```sh
-free -h
-sudo ss -ltnp | grep -E ':(80|443) '
+curl -fsSL https://raw.githubusercontent.com/DjonesErison/SITE-INSANOS/main/vps/conferir.sh -o /tmp/conferir.sh
+sh /tmp/conferir.sh
 ```
 
-## 1. Baixar o site
+Ele só consulta, não altera nada. Todas as linhas devem começar com `ok`. Se aparecer `ATENÇÃO`, resolva antes de seguir. O aviso mais importante é o de que o Caddy em uso é diferente do Caddyfile: nesse caso a etapa 5 poderia tirar outros sites do ar.
 
 ```sh
-sudo mkdir -p /opt/insanos && sudo chown $USER /opt/insanos
+mkdir -p /opt/insanos
 git clone https://github.com/DjonesErison/SITE-INSANOS /opt/insanos/site-insanos
 ```
 
-## 2. Instalar o Supabase
+## 2. Preparar
 
-O instalador oficial coloca o Docker, cria as senhas e pergunta os endereços:
+Troque os endereços pelos seus:
 
 ```sh
-cd /opt/insanos
-curl -fsSL https://supabase.link/setup.sh -o setup.sh
-less setup.sh        # leia antes de rodar
-sh setup.sh
-cd supabase-project
+sh /opt/insanos/site-insanos/vps/preparar.sh insanos.seudominio.com.br api-insanos.seudominio.com.br
 ```
 
-## 3. Configurar
+Isso baixa o Supabase, cria as senhas e escreve as configurações em `/opt/insanos`. Nada é ligado ainda. A porta interna é a 18700; se ela estiver ocupada, escreva outra no fim do comando.
 
-Abra o `.env` com `nano .env` e ajuste. Troque os endereços pelos seus:
+Depois abra `nano /opt/insanos/supabase/.env` e preencha o e-mail:
 
 ```
-SUPABASE_PUBLIC_URL=https://api.seudominio.com.br
-API_EXTERNAL_URL=https://api.seudominio.com.br/auth/v1
-SITE_URL=https://insanos.seudominio.com.br
-PROXY_DOMAIN=api.seudominio.com.br
-
 SMTP_ADMIN_EMAIL=nao-responda@seudominio.com.br
 SMTP_HOST=...
 SMTP_PORT=587
 SMTP_USER=...
 SMTP_PASS=...
 SMTP_SENDER_NAME=Insanos Adventure
-
-SITE_DOMAIN=insanos.seudominio.com.br
-INSANOS_DIR=/opt/insanos/site-insanos
 ```
 
-As duas últimas linhas não existem no arquivo original, acrescente no fim. Confira também se `ENABLE_EMAIL_AUTOCONFIRM` está em `false`: é isso que obriga a confirmar o e-mail.
-
-## 4. Ligar
+## 3. Ligar o banco
 
 ```sh
-cp ../site-insanos/vps/docker-compose.insanos.yml .
-cp ../site-insanos/vps/insanos.caddy volumes/proxy/caddy/
-echo 'import insanos.caddy' >> volumes/proxy/caddy/Caddyfile   # só uma vez
-sh run.sh config add caddy
-sh run.sh config add insanos
-sh run.sh start
+cd /opt/insanos/supabase
+docker compose up -d --wait
+docker compose ps
 ```
 
-O certificado HTTPS é criado sozinho. Para conferir, este comando deve responder `401`:
+Só devem aparecer contêineres `insanos-*`.
+
+## 4. Criar as tabelas
 
 ```sh
-curl -I https://api.seudominio.com.br/auth/v1/
-```
-
-O complemento `insanos` deixa desligados os serviços que o site não usa e limita a memória de cada um, para não atrapalhar outros programas. O banco de dados não fica aberto para a internet.
-
-## 5. Criar as tabelas
-
-```sh
-docker exec -i supabase-db psql -U postgres -v ON_ERROR_STOP=1 < ../site-insanos/banco/001_cadastros.sql
+docker exec -i insanos-db psql -U postgres -v ON_ERROR_STOP=1 < /opt/insanos/site-insanos/banco/001_cadastros.sql
 ```
 
 A última linha deve ser `COMMIT`.
 
-## 6. Ligar o site ao banco
+## 5. Publicar pelo Caddy
 
-Edite `/opt/insanos/site-insanos/site/config.js` com o endereço do Supabase e a `SUPABASE_PUBLISHABLE_KEY` do `.env`:
-
-```js
-window.INSANOS_CONFIG = { url: 'https://api.seudominio.com.br', chave: 'sb_publishable_...' };
-```
-
-A chave pública pode aparecer no site. A `SUPABASE_SECRET_KEY` nunca.
-
-Abra o site, faça seu cadastro e confirme o código que chega no e-mail.
-
-## 7. Virar organizador
-
-Depois de se cadastrar, rode com o seu e-mail no lugar do exemplo:
+Guarde uma cópia do Caddyfile e acrescente uma linha no fim dele:
 
 ```sh
-sed "s/troque@pelo-seu-email.com.br/voce@exemplo.com/" ../site-insanos/banco/002_organizador.sql | docker exec -i supabase-db psql -U postgres
+cp /etc/caddy/Caddyfile /etc/caddy/Caddyfile.antes-insanos
+cp /opt/insanos/insanos.caddy /etc/caddy/insanos.caddy
+printf '\nimport /etc/caddy/insanos.caddy\n' >> /etc/caddy/Caddyfile
+systemctl reload caddy
+```
+
+O `reload` não derruba os outros sites. Se houver erro na configuração, o Caddy recusa e continua com a anterior. O certificado HTTPS é criado sozinho. Para conferir, este comando deve responder `401`:
+
+```sh
+curl -sI https://api-insanos.seudominio.com.br/auth/v1/ | head -1
+```
+
+Confira também se os seus outros sites continuam abrindo. Para desfazer esta etapa:
+
+```sh
+cp /etc/caddy/Caddyfile.antes-insanos /etc/caddy/Caddyfile && systemctl reload caddy
+```
+
+## 6. Virar organizador
+
+Abra o site, faça seu cadastro e confirme o código que chega no e-mail. Depois rode com o seu e-mail no lugar do exemplo:
+
+```sh
+sed "s/troque@pelo-seu-email.com.br/voce@exemplo.com/" /opt/insanos/site-insanos/banco/002_organizador.sql | docker exec -i insanos-db psql -U postgres
 ```
 
 Deve aparecer `INSERT 0 1`. Recarregue o site: o botão **Ver cadastros** aparece no rodapé.
@@ -113,19 +104,31 @@ Deve aparecer `INSERT 0 1`. Recarregue o site: o botão **Ver cadastros** aparec
 Atualizar o site:
 
 ```sh
-cd /opt/insanos/site-insanos && git pull
+git -C /opt/insanos/site-insanos pull
 ```
 
-Abrir o painel do Supabase, quando precisar. Ele fica no endereço da API, e `sh run.sh secrets` mostra o usuário e a senha. Desligue depois de usar:
+Abrir o painel do Supabase, quando precisar. Ele não fica na internet. Ligue na VPS:
 
 ```sh
-cd /opt/insanos/supabase-project
+cd /opt/insanos/supabase
 docker compose --profile painel up -d
+grep ^DASHBOARD_ .env        # usuário e senha do painel
+```
+
+No seu computador, rode `ssh -L 18700:127.0.0.1:18700 root@IP-DA-VPS` e abra `http://localhost:18700`. Desligue depois de usar:
+
+```sh
 docker compose --profile painel stop studio meta
 ```
 
 Cópia de segurança do banco. Guarde fora da VPS e nunca no GitHub, porque tem dados pessoais:
 
 ```sh
-( umask 077; docker exec supabase-db pg_dump -U postgres -Fc -n public -n auth postgres > ~/insanos-$(date +%F).dump )
+( umask 077; docker exec insanos-db pg_dump -U postgres -Fc -n public -n auth postgres > ~/insanos-$(date +%F).dump )
+```
+
+Desligar só o Insanos, sem apagar os dados:
+
+```sh
+cd /opt/insanos/supabase && docker compose down
 ```

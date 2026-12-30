@@ -1,12 +1,32 @@
-{$SITE_DOMAIN} {
-	root * /srv/insanos
+# Modelo. O vps/preparar.sh troca os endereços e a porta e grava em /opt/insanos/insanos.caddy.
+SITE_DOMINIO {
 	encode gzip
-	file_server
+	# As configurações ficam fora da pasta do Git
+	handle /config.js {
+		root * /opt/insanos/publico
+		file_server
+	}
+	handle {
+		root * /opt/insanos/site-insanos/site
+		file_server
+	}
 	header {
 		-server
 		X-Content-Type-Options nosniff
 		Referrer-Policy strict-origin-when-cross-origin
 		Cache-Control "no-cache"
-		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://{$PROXY_DOMAIN}; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+		Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://API_DOMINIO; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
 	}
+}
+
+API_DOMINIO {
+	# Só login e dados. O painel do Supabase não fica na internet.
+	@api path /auth/v1/* /rest/v1/*
+	handle @api {
+		reverse_proxy 127.0.0.1:API_PORTA
+	}
+	handle {
+		respond 404
+	}
+	header -server
 }
